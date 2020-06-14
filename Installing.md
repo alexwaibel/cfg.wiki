@@ -3,6 +3,7 @@
 * [Zsh](https://www.zsh.org/)
 * [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh)
 * [Pure](https://github.com/sindresorhus/pure)
+* [Zsh Syntax Highlighting](https://github.com/zsh-users/zsh-syntax-highlighting)
 
 ## Provisioning New System
 
